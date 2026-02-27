@@ -4,7 +4,7 @@
 
 [![Julia](https://img.shields.io/badge/julia-1.9+-blue.svg)](https://julialang.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Us-7289da.svg)](https://discord.gg/killers)
+[![X/Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2.svg)](https://x.com/AnonAntics)
 
 High-performance file signature detection and integrity checking tool written in Julia, demonstrating:
 
@@ -231,7 +231,7 @@ JULIA_NUM_THREADS=4 julia sigcheck.jl -r /large/directory/
 
 ## Community
 
-- **Discord**: [discord.gg/killers](https://discord.gg/killers)
+- **Twitter**: [x.com/AnonAntics](https://x.com/AnonAntics)
 - **GitHub**: [bad-antics](https://github.com/bad-antics)
 - **Portal**: [bad-antics.github.io](https://bad-antics.github.io)
 
